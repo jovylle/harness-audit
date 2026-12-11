@@ -30,6 +30,9 @@
   "url": "https://harness-audit.du1.uk/"
 }
 </script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"VideoObject","name":"harness-audit in 24 seconds","description":"A guard blocks rm -rf, the audit finds fail-open hooks, and one rules line states the policy.","thumbnailUrl":"https://harness-audit.du1.uk/og.png","contentUrl":"https://harness-audit.du1.uk/demo.mp4","uploadDate":"2026-12-12","duration":"PT24S"}
+</script>
 <style>
 :root{--bg:#0b0f14;--fg:#e6edf3;--mute:#8b98a5;--acc:#4ade80;--card:#121821;--line:#223}
 *{box-sizing:border-box}
@@ -55,6 +58,8 @@ footer{margin-top:56px;color:var(--mute);font-size:.9rem}
 <p class="lead">harness-audit checks that the hooks around Claude Code, Codex, Kiro CLI and OpenCode really block bad calls, then guards them. It fails closed. Python 3, no dependencies, MIT.</p>
 <p><a class="btn" href="https://github.com/jovylle/harness-audit">View on GitHub</a><a href="#install">Install</a></p>
 </header>
+
+<video controls preload="metadata" poster="/og.png" width="100%" style="border-radius:8px;margin-top:28px"><source src="/demo.mp4" type="video/mp4"></video>
 
 <h2>Rules are a request. Hooks are enforcement.</h2>
 <p>A rules file asks the model to behave. A model in a hurry can ignore it. A PreToolUse hook runs outside the model and can stop the call. But a hook that crashes, times out or points at a missing file usually lets the call through. harness-audit finds those gaps.</p>
