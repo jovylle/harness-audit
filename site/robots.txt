@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://harness-audit.pages.dev/sitemap.xml
