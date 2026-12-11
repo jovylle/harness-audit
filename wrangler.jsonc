@@ -1,0 +1,8 @@
+{
+  "name": "harness-audit",
+  "compatibility_date": "2026-11-01",
+  "assets": { "directory": "./site" },
+  "routes": [
+    { "pattern": "harness-audit.du1.uk", "custom_domain": true }
+  ]
+}
